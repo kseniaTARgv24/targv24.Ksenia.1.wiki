@@ -1,0 +1,3 @@
+- [Tsuklid](https://github.com/kseniaTARgv24/targv24.Ksenia.1/tree/8a7e1f3a7acc7d6a413f9cd6f49d9322ad6b74ac/%D0%A6%D0%B8%D0%BA%D0%BB%D1%8B)
+- [Lineaarsed programmid](https://github.com/kseniaTARgv24/targv24.Ksenia.1/tree/8a7e1f3a7acc7d6a413f9cd6f49d9322ad6b74ac/%D0%9B%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D1%8B%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B)
+- [IF operaator](https://github.com/kseniaTARgv24/targv24.Ksenia.1/tree/8a7e1f3a7acc7d6a413f9cd6f49d9322ad6b74ac/if)
